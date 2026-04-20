@@ -1,58 +1,71 @@
 <!DOCTYPE html>
 <html>
 <body>
-    <h2>Kod źródłowy Zadania 42</h2>
-    <textarea cols="100" rows="30" readonly>
+	<h1>Kod Zadania 42</h1>
+   <textarea cols="200" rows="70" readonly>
 <!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="utf-8">
-    <title>Zadanie 38</title>
+    <title>Zywicki Z42_JS</title>
 </head>
 <body style="background-color: silver;">
-    <div style="color: green; font-size: 43px;">
-        Eryk Żywicki<br>
-        liczba1=4, liczba2=11, liczba3=7, liczba4=11<br><br>
-        MENU:<br>
-        <div style="color: red;">
-            4 - Teoria o operatorach logicznych<br>
-            27 - Sprawdź czy liczba należy do przedziału (4; 11]<br>
-            68 - Sprawdź czy liczba należy do przedziału (-oo; 7) lub [11; +oo)<br>
-        </div>
-    </div>
+    <script>
+        // Dane dla: Nikodem Żywicki
+        var liczba1 = 7; // Nikodem = 7
+        var liczba2 = 7 + 7; // imię + nazwisko = 14
+        var liczba3 = 7; // Zywicki = 7
+        var liczba4 = 7 + 7; // nazwisko + imię = 14
 
-    <script language="JavaScript">
-        var opcja_zyw = prompt("Wybierz opcję (4, 27, 68):", "");
-        
-        if (opcja_zyw == 4) {
-            document.write("<font color=blue size=7>Jesteś w opcja 4 --> teoria</font><br>");
-            document.write("<font color=green size=5>&& to logiczne I (AND)</font><br>");
-            document.write("<font color=green size=5>|| to logiczne LUB (OR)</font><br>");
-            document.write("<font color=green size=5>! to zaprzeczenie (NOT)</font><br>");
+        // Rozmiar czcionki: 40 + (30 % 7) = 42
+        document.write("<div style='color:green; font-size:42px;'>");
+        document.write("Moje nazwisko to: Nikodem Żywicki<br>");
+        document.write("liczba1 = " + liczba1 + "<br>");
+        document.write("liczba2 = 7 + 7 = " + liczba2 + "<br>");
+        document.write("liczba3 = " + liczba3 + "<br>");
+        document.write("liczba4 = 7 + 7 = " + liczba4 + "<br><br>");
+        document.write("</div>");
+
+        document.write("<div style='color:red; font-size:42px;'>");
+        document.write("-------------MENU-------------<br>");
+        document.write("7-wyświetlanie teorii o operatorach<br>");
+        document.write("27- czy liczba należy do przedziału ("+liczba1+" ; "+liczba2+"]<br>");
+        document.write("80- czy liczba należy do przedziału (-oo ; "+liczba3+") lub ["+liczba4+" ; +oo)<br>");
+        document.write("</div>");
+
+        var opcja_zyw = prompt("Podaj opcje=", "");
+
+        if (opcja_zyw == 7) {
+            document.write("<font color=green size=7>Jesteś w opcji 7 --> teoria</font><br>");
+            document.write("<font color=blue size=5>&& i x=3 y=4 (x<9 && y>2) wynik->prawda<br>");
+            document.write("|| lub x=3 y=4 (x==8 || y==6) wynik->fałsz<br>");
+            document.write("! zaprzeczenie x=3 y=4 !(x==y) wynik->prawda</font><br>");
         } 
         else if (opcja_zyw == 27) {
-            var liczba_zyw = parseFloat(prompt("Podaj liczbę dla przedziału (4; 11]:", ""));
-            if (liczba_zyw > 4 && liczba_zyw <= 11) {
-                document.write("<font color=green size=7>Liczba " + liczba_zyw + " należy do przedziału</font><br>");
+            var liczba_zyw = prompt("Jesteś w opcji 27. Podaj liczbę:", "");
+            liczba_zyw = parseFloat(liczba_zyw);
+            if (liczba_zyw > liczba1 && liczba_zyw <= liczba2) {
+                document.write("<font color=green size=7>liczba " + liczba_zyw + " należy do przedziału ("+liczba1+";"+liczba2+"]</font><br>");
             } else {
-                document.write("<font color=red size=7>Liczba " + liczba_zyw + " NIE należy do przedziału</font><br>");
+                document.write("<font color=red size=7>liczba " + liczba_zyw + " NIE należy do przedziału ("+liczba1+";"+liczba2+"]</font><br>");
             }
         } 
-        else if (opcja_zyw == 68) {
-            var liczba2_zyw = parseFloat(prompt("Podaj liczbę dla przedziału (-oo; 7) lub [11; +oo):", ""));
-            if (liczba2_zyw < 7 || liczba2_zyw >= 11) {
-                document.write("<font color=green size=7>Liczba w przedziale</font><br>");
+        else if (opcja_zyw == 80) {
+            var liczba2_zyw = prompt("Jesteś w opcji 80. Podaj liczbę:", "");
+            liczba2_zyw = parseFloat(liczba2_zyw);
+            if (liczba2_zyw < liczba3 || liczba2_zyw >= liczba4) {
+                document.write("<font color=green size=7>liczba " + liczba2_zyw + " należy do przedziału (-oo;"+liczba3+") lub ["+liczba4+";+oo)</font><br>");
             } else {
-                document.write("<font color=red size=7>Liczba poza przedziałem</font><br>");
+                document.write("<font color=red size=7>liczba " + liczba2_zyw + " NIE należy do przedziału</font><br>");
             }
         } 
         else {
-            document.write("<font color=red size=7>nie ma takiej opcji</font><br>");
+            document.write("<font color=red size=7>nie ma takiej opcji</font><br>"); 
         }
     </script>
-</body>
-</html>
-</textarea><br><br>
+    <br>
     <input type="button" value="Zamknij okno" onclick="window.close()">
 </body>
+</html>
+</textarea>
 </html>
